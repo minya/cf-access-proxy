@@ -1,0 +1,7 @@
+# Allow-list: only what the build needs enters the context.
+*
+!go.mod
+!go.sum
+!cmd/
+!cfaccess/
+**/*_test.go
